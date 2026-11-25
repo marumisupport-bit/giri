@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://marumisupport-bit.github.io/giri/sitemap.xml

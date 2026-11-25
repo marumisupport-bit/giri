@@ -1,0 +1,35 @@
+:root{--c:#455A64;--bg:#F7F3EE;--card:#fff;--ink:#2b2b2b;--sub:#6b6b6b;--line:#e4ddd3;--ok:#2E7D32}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;line-height:1.75;font-size:16px}
+a{color:var(--c)}
+header.top{background:var(--c);color:#fff;padding:14px 16px}
+header.top a{color:#fff;text-decoration:none;font-weight:700}
+main{max-width:760px;margin:0 auto;padding:16px}
+nav.crumb{font-size:13px;color:var(--sub);margin:4px 0 12px}
+nav.crumb a{color:var(--sub)}
+h1{font-size:24px;line-height:1.4;margin:8px 0 12px}
+h2{font-size:19px;margin:28px 0 10px;padding-left:10px;border-left:5px solid var(--c)}
+.lead{color:var(--sub)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+.memo{border-left:5px solid #F2B705}
+.trap{border-left:5px solid #C62828}
+.label{font-weight:700;font-size:14px;display:block;margin-bottom:4px}
+ul.points{padding-left:1.2em;margin:0}
+ul.points li{margin:6px 0}
+ol.choices{padding-left:1.6em;margin:8px 0}
+ol.choices li{margin:4px 0}
+details{margin-top:8px;background:#F1F5F7;border-radius:8px;padding:8px 12px}
+summary{cursor:pointer;font-weight:700;color:var(--c)}
+.ans{color:var(--ok);font-weight:700}
+.cta{display:block;text-align:center;background:var(--c);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 16px;margin:20px 0}
+.cta small{display:block;font-weight:400;font-size:13px;opacity:.9}
+table.ov{width:100%;border-collapse:collapse}
+table.ov th,table.ov td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+table.ov th{white-space:nowrap;width:6em;color:var(--sub);font-weight:400}
+ul.notes{list-style:none;padding:0;margin:0}
+ul.notes li{border-bottom:1px solid var(--line)}
+ul.notes a{display:block;padding:10px 4px;text-decoration:none}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:24px 0;font-size:14px}
+h2.h2top{margin-top:0}
+.small{font-size:13px;color:var(--sub);margin:8px 0 0}
+footer{max-width:760px;margin:24px auto;padding:16px;font-size:12px;color:var(--sub)}
