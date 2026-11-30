@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>開発の工程とテスト｜ITパスポートの要点と練習問題</title>
+<meta name="description" content="ITパスポート試験の「開発の工程とテスト」を要点・覚え方・ひっかけと練習問題4問で解説。要件定義→設計→プログラミング→テスト→運用・保守。">
+<meta property="og:title" content="開発の工程とテスト｜ITパスポートの要点と練習問題">
+<meta property="og:description" content="ITパスポート試験の「開発の工程とテスト」を要点・覚え方・ひっかけと練習問題4問で解説。要件定義→設計→プログラミング→テスト→運用・保守。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#4B5A8F">
+<link rel="canonical" href="https://marumisupport-bit.github.io/giri/itpass/m01.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../index.html">ギリ合格シリーズ｜資格の問題集</a></header>
+<main>
+<nav class="crumb"><a href="../index.html">トップ</a> › <a href="index.html">ITパスポート</a> › マネジメント</nav>
+<h1>開発の工程とテスト｜ITパスポートの要点と練習問題</h1>
+<p class="lead">ITパスポート試験「マネジメント」の頻出テーマです。要点を読んだら、下の練習問題で確認しましょう。</p>
+<h2>要点</h2>
+<div class="card"><ul class="points"><li>要件定義→設計→プログラミング→テスト→運用・保守。</li><li>ブラックボックス＝入出力だけ見る、ホワイトボックス＝内部構造（命令・分岐）を網羅。</li><li>単体→結合→システム→受入れ（運用）テスト。修正の影響を確かめるのは回帰テスト。</li></ul></div>
+<h2>練習問題（4問）</h2>
+<div class="card">
+<p><b>問1.</b> システム開発の工程を、一般的な順番に並べたものはどれか。</p>
+<ol class="choices"><li>要件定義 → 設計 → プログラミング → テスト → 運用・保守</li><li>要件定義 → プログラミング → 設計 → テスト → 運用・保守</li><li>設計 → 要件定義 → テスト → プログラミング → 運用・保守</li><li>プログラミング → 要件定義 → 設計 → テスト → 運用・保守</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：1. 要件定義 → 設計 → プログラミング → テスト → 運用・保守</p>
+<p>一般的には、要件定義→設計（外部設計・内部設計）→プログラミング→テスト→導入・受入れ→運用・保守の順に進める。</p>
+</details>
+</div><div class="card">
+<p><b>問2.</b> 利用者の視点から、画面や帳票、操作の流れなど、システムの外から見た仕様を決める工程はどれか。</p>
+<ol class="choices"><li>内部設計</li><li>外部設計</li><li>要件定義</li><li>プログラム設計</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：2. 外部設計</p>
+<p>外部設計は、利用者から見える部分（画面・帳票・入出力など）を設計する。内部設計は、開発者の視点でシステムの内部の構造を設計する。</p>
+</details>
+</div><div class="card">
+<p><b>問3.</b> プログラムの内部構造を考慮せず、入力と出力だけに注目して、仕様どおりに動くかを確かめるテストはどれか。</p>
+<ol class="choices"><li>ホワイトボックステスト</li><li>負荷テスト</li><li>ブラックボックステスト</li><li>回帰テスト</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：3. ブラックボックステスト</p>
+<p>ブラックボックステストは、仕様書をもとに入力と期待する出力を確かめる。ホワイトボックステストは、内部構造（命令や分岐）をすべて通るかを確かめる。</p>
+</details>
+</div><div class="card">
+<p><b>問4.</b> プログラムの内部構造に注目し、すべての命令や分岐が少なくとも1回は実行されるようにテストケースを作るテストはどれか。</p>
+<ol class="choices"><li>ブラックボックステスト</li><li>システムテスト</li><li>運用テスト</li><li>ホワイトボックステスト</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：4. ホワイトボックステスト</p>
+<p>ホワイトボックステストは、命令網羅や分岐網羅などの基準で、内部の処理の流れを確かめる。</p>
+</details>
+</div>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.marumi.itpass&amp;referrer=utm_source%3Dweb%26utm_medium%3Dm01%26utm_campaign%3Ditpass" rel="noopener">アプリで全614問を解く（無料）<small>Google Play「ITパスポート 問題集・一問一答｜ギリ合格」</small></a>
+<div class="pager"><a href="s15.html">← AIとデータ活用</a><a href="m02.html">開発手法とアジャイル →</a></div>
+</main>
+<footer>
+<p>掲載している問題と解説は、公開されている試験範囲・法令・公的資料をもとに独自に作成したものです。実際の試験問題ではありません。試験の主催団体・政府機関とは関係ありません。最新の試験情報は必ず公式サイトでご確認ください。</p>
+<p>ITパスポートは独立行政法人情報処理推進機構（IPA）の登録商標です。</p>
+<p>このサイトは Cookie やアクセス解析を使っていません。<a href="https://sites.google.com/view/marumi-shikaku-privacy" rel="noopener">アプリのプライバシーポリシー</a></p>
+<p>© marumi</p>
+</footer>
+</body>
+</html>

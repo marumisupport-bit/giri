@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>MCP・A2A・Agent Skills｜生成AIパスポートの要点と練習問題</title>
+<meta name="description" content="生成AIパスポート試験の「MCP・A2A・Agent Skills」を要点・覚え方・ひっかけと練習問題3問で解説。MCP＝AIと外部のツール・データをつなぐ共通規格（Anthropicが2024年に公開）。機能を出す側がMCPサーバー">
+<meta property="og:title" content="MCP・A2A・Agent Skills｜生成AIパスポートの要点と練習問題">
+<meta property="og:description" content="生成AIパスポート試験の「MCP・A2A・Agent Skills」を要点・覚え方・ひっかけと練習問題3問で解説。MCP＝AIと外部のツール・データをつなぐ共通規格（Anthropicが2024年に公開）。機能を出す側がMCPサーバー">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#5C4F8C">
+<link rel="canonical" href="https://marumisupport-bit.github.io/giri/genai/a06.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../index.html">ギリ合格シリーズ｜資格の問題集</a></header>
+<main>
+<nav class="crumb"><a href="../index.html">トップ</a> › <a href="index.html">生成AIパスポート</a> › エージェント</nav>
+<h1>MCP・A2A・Agent Skills｜生成AIパスポートの要点と練習問題</h1>
+<p class="lead">生成AIパスポート試験「エージェント」の頻出テーマです。要点を読んだら、下の練習問題で確認しましょう。</p>
+<h2>要点</h2>
+<div class="card"><ul class="points"><li>MCP＝AIと外部のツール・データをつなぐ共通規格（Anthropicが2024年に公開）。機能を出す側がMCPサーバー。</li><li>A2A＝エージェント同士をつなぐ。マルチエージェント・サブエージェントで役割分担。</li><li>Agent Skills＝手順書や資料のまとまりを、必要なときだけ読み込む仕組み。</li></ul></div>
+<div class="card trap"><span class="label">ひっかけに注意</span>MCP＝「AIとツール」、A2A＝「エージェントとエージェント」。</div>
+<h2>練習問題（3問）</h2>
+<div class="card">
+<p><b>問1.</b> AIアプリケーションと外部のツールやデータソースを接続するための共通の規格として、Anthropicが2024年に公開したものはどれか。</p>
+<ol class="choices"><li>SSO</li><li>C2PA</li><li>MCP（Model Context Protocol）</li><li>HTTP</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：3. MCP（Model Context Protocol）</p>
+<p>MCP（Model Context Protocol）は、AIと外部のツール・データを共通の方法でつなぐためのオープンな規格。個別の連携の開発を減らせる。</p>
+</details>
+</div><div class="card">
+<p><b>問2.</b> MCPの仕組みで、データベース・ファイル・業務アプリなどの機能をAIに提供する側のプログラムを何というか。</p>
+<ol class="choices"><li>MCPモニター</li><li>ベクトルデータベース</li><li>ガードレール</li><li>MCPサーバー</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：4. MCPサーバー</p>
+<p>MCPサーバーは、外部のツールやデータの機能をMCPの規格でAIに提供する。AI側のアプリはMCPクライアントとしてそれを使う。</p>
+</details>
+</div><div class="card">
+<p><b>問3.</b> MCPの利点として、適切なものはどれか。</p>
+<ol class="choices"><li>共通の規格でつなぐため、AIアプリとツールの組み合わせごとに個別の連携を作る手間が減る</li><li>MCPを使うと、LLMのパラメータ数が増える</li><li>MCPは画像のノイズを除去する技術である</li><li>MCPを使うと、権限管理が一切不要になる</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：1. 共通の規格でつなぐため、AIアプリとツールの組み合わせごとに個別の連携を作る手間が減る</p>
+<p>MCPは、AIと外部ツールの接続方法を標準化したもの。ただし、外部のデータや操作にアクセスするため、権限管理は重要。</p>
+</details>
+</div>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.marumi.genai&amp;referrer=utm_source%3Dweb%26utm_medium%3Da06%26utm_campaign%3Dgenai" rel="noopener">アプリで全462問を解く（無料）<small>Google Play「生成AIパスポート 問題集・模擬試験｜ギリ合格」</small></a>
+<div class="pager"><a href="a05.html">← 記憶とコンテキストエンジニアリング</a><a href="a07.html">エージェントの活用事例 →</a></div>
+</main>
+<footer>
+<p>掲載している問題と解説は、公開されている試験範囲・法令・公的資料をもとに独自に作成したものです。実際の試験問題ではありません。試験の主催団体・政府機関とは関係ありません。最新の試験情報は必ず公式サイトでご確認ください。</p>
+<p>このサイトは Cookie やアクセス解析を使っていません。<a href="https://sites.google.com/view/marumi-shikaku-privacy" rel="noopener">アプリのプライバシーポリシー</a></p>
+<p>© marumi</p>
+</footer>
+</body>
+</html>

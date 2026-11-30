@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>トランザクションと排他制御｜ITパスポートの要点と練習問題</title>
+<meta name="description" content="ITパスポート試験の「トランザクションと排他制御」を要点・覚え方・ひっかけと練習問題3問で解説。コミット＝確定、ロールバック＝処理前に戻す（更新前ログ）、ロールフォワード＝障害直前まで回復（更新後ログ）。">
+<meta property="og:title" content="トランザクションと排他制御｜ITパスポートの要点と練習問題">
+<meta property="og:description" content="ITパスポート試験の「トランザクションと排他制御」を要点・覚え方・ひっかけと練習問題3問で解説。コミット＝確定、ロールバック＝処理前に戻す（更新前ログ）、ロールフォワード＝障害直前まで回復（更新後ログ）。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#4B5A8F">
+<link rel="canonical" href="https://marumisupport-bit.github.io/giri/itpass/t14.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../index.html">ギリ合格シリーズ｜資格の問題集</a></header>
+<main>
+<nav class="crumb"><a href="../index.html">トップ</a> › <a href="index.html">ITパスポート</a> › テクノロジ</nav>
+<h1>トランザクションと排他制御｜ITパスポートの要点と練習問題</h1>
+<p class="lead">ITパスポート試験「テクノロジ」の頻出テーマです。要点を読んだら、下の練習問題で確認しましょう。</p>
+<h2>要点</h2>
+<div class="card"><ul class="points"><li>コミット＝確定、ロールバック＝処理前に戻す（更新前ログ）、ロールフォワード＝障害直前まで回復（更新後ログ）。</li><li>排他制御＝ロックで同時更新の矛盾を防ぐ。互いに待ち続けるのがデッドロック。</li></ul></div>
+<h2>練習問題（3問）</h2>
+<div class="card">
+<p><b>問1.</b> データベースで、「口座Aから出金し、口座Bに入金する」のように、分けることのできない一連の処理のまとまりを何というか。</p>
+<ol class="choices"><li>ビュー</li><li>トランザクション</li><li>インデックス</li><li>スキーマ</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：2. トランザクション</p>
+<p>トランザクションは、すべて成功するか、すべて取り消されるかのどちらかでなければならない処理の単位。</p>
+</details>
+</div><div class="card">
+<p><b>問2.</b> トランザクションの処理がすべて正常に終わったときに、更新内容をデータベースに確定させることを何というか。</p>
+<ol class="choices"><li>ロールバック</li><li>チェックポイント</li><li>コミット</li><li>ロールフォワード</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：3. コミット</p>
+<p>コミットは更新を確定させること。ロールバックは、途中で失敗した処理を取り消して、処理前の状態に戻すこと。</p>
+</details>
+</div><div class="card">
+<p><b>問3.</b> トランザクションの途中で障害が起きたとき、更新前のログを使って、データベースをトランザクションの開始前の状態に戻すことを何というか。</p>
+<ol class="choices"><li>ロールフォワード</li><li>バックアップ</li><li>コミット</li><li>ロールバック</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：4. ロールバック</p>
+<p>ロールバックは、更新前ログを使って処理前の状態に戻す。</p>
+</details>
+</div>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.marumi.itpass&amp;referrer=utm_source%3Dweb%26utm_medium%3Dt14%26utm_campaign%3Ditpass" rel="noopener">アプリで全614問を解く（無料）<small>Google Play「ITパスポート 問題集・一問一答｜ギリ合格」</small></a>
+<div class="pager"><a href="t13.html">← データベースの基本</a><a href="t15.html">ネットワークの基礎 →</a></div>
+</main>
+<footer>
+<p>掲載している問題と解説は、公開されている試験範囲・法令・公的資料をもとに独自に作成したものです。実際の試験問題ではありません。試験の主催団体・政府機関とは関係ありません。最新の試験情報は必ず公式サイトでご確認ください。</p>
+<p>ITパスポートは独立行政法人情報処理推進機構（IPA）の登録商標です。</p>
+<p>このサイトは Cookie やアクセス解析を使っていません。<a href="https://sites.google.com/view/marumi-shikaku-privacy" rel="noopener">アプリのプライバシーポリシー</a></p>
+<p>© marumi</p>
+</footer>
+</body>
+</html>

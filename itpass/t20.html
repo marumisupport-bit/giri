@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>ネットワークの防御｜ITパスポートの要点と練習問題</title>
+<meta name="description" content="ITパスポート試験の「ネットワークの防御」を要点・覚え方・ひっかけと練習問題3問で解説。ファイアウォール＝規則に従って通信を通す・遮断。DMZ＝公開サーバを置く区域。">
+<meta property="og:title" content="ネットワークの防御｜ITパスポートの要点と練習問題">
+<meta property="og:description" content="ITパスポート試験の「ネットワークの防御」を要点・覚え方・ひっかけと練習問題3問で解説。ファイアウォール＝規則に従って通信を通す・遮断。DMZ＝公開サーバを置く区域。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#4B5A8F">
+<link rel="canonical" href="https://marumisupport-bit.github.io/giri/itpass/t20.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../index.html">ギリ合格シリーズ｜資格の問題集</a></header>
+<main>
+<nav class="crumb"><a href="../index.html">トップ</a> › <a href="index.html">ITパスポート</a> › テクノロジ</nav>
+<h1>ネットワークの防御｜ITパスポートの要点と練習問題</h1>
+<p class="lead">ITパスポート試験「テクノロジ」の頻出テーマです。要点を読んだら、下の練習問題で確認しましょう。</p>
+<h2>要点</h2>
+<div class="card"><ul class="points"><li>ファイアウォール＝規則に従って通信を通す・遮断。DMZ＝公開サーバを置く区域。</li><li>WAF＝Webアプリへの攻撃を防ぐ、IDS＝検知して通知、IPS＝検知して遮断、VPN＝暗号化した仮想の専用線。</li></ul></div>
+<h2>練習問題（3問）</h2>
+<div class="card">
+<p><b>問1.</b> 社内ネットワークとインターネットの境界に置き、決められた規則に従って通信を通過させたり遮断したりする仕組みはどれか。</p>
+<ol class="choices"><li>DNSサーバ</li><li>ルータのDHCP機能</li><li>ファイアウォール</li><li>プロキシサーバ</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：3. ファイアウォール</p>
+<p>ファイアウォールは、IPアドレスやポート番号などをもとに、許可された通信だけを通す（パケットフィルタリング）。</p>
+</details>
+</div><div class="card">
+<p><b>問2.</b> 社内ネットワークとインターネットの間に設ける、外部に公開するWebサーバやメールサーバを置くための区域はどれか。</p>
+<ol class="choices"><li>LAN</li><li>VPN</li><li>SSID</li><li>DMZ</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：4. DMZ</p>
+<p>DMZ（非武装地帯）に公開サーバを置くことで、公開サーバが攻撃されても、社内ネットワークへの被害を防ぎやすくなる。</p>
+</details>
+</div><div class="card">
+<p><b>問3.</b> Webアプリケーションへの通信の内容を検査して、SQLインジェクションやクロスサイトスクリプティングなどの攻撃を防ぐ仕組みはどれか。</p>
+<ol class="choices"><li>WAF</li><li>VPN</li><li>NAT</li><li>IDS</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：1. WAF</p>
+<p>WAF（Web Application Firewall）は、Webアプリケーションを狙う攻撃を、通信の中身を見て防御する。</p>
+</details>
+</div>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.marumi.itpass&amp;referrer=utm_source%3Dweb%26utm_medium%3Dt20%26utm_campaign%3Ditpass" rel="noopener">アプリで全614問を解く（無料）<small>Google Play「ITパスポート 問題集・一問一答｜ギリ合格」</small></a>
+<div class="pager"><a href="t19.html">← 認証とアクセス管理</a><a href="t21.html">暗号とデジタル署名 →</a></div>
+</main>
+<footer>
+<p>掲載している問題と解説は、公開されている試験範囲・法令・公的資料をもとに独自に作成したものです。実際の試験問題ではありません。試験の主催団体・政府機関とは関係ありません。最新の試験情報は必ず公式サイトでご確認ください。</p>
+<p>ITパスポートは独立行政法人情報処理推進機構（IPA）の登録商標です。</p>
+<p>このサイトは Cookie やアクセス解析を使っていません。<a href="https://sites.google.com/view/marumi-shikaku-privacy" rel="noopener">アプリのプライバシーポリシー</a></p>
+<p>© marumi</p>
+</footer>
+</body>
+</html>

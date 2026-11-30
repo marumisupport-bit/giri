@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>ルールベースと機械学習｜生成AIパスポートの要点と練習問題</title>
+<meta name="description" content="生成AIパスポート試験の「ルールベースと機械学習」を要点・覚え方・ひっかけと練習問題4問で解説。ルールベース＝人が書いた「もし〜なら」の規則で判断。理由は説明しやすいが、想定外に弱い。">
+<meta property="og:title" content="ルールベースと機械学習｜生成AIパスポートの要点と練習問題">
+<meta property="og:description" content="生成AIパスポート試験の「ルールベースと機械学習」を要点・覚え方・ひっかけと練習問題4問で解説。ルールベース＝人が書いた「もし〜なら」の規則で判断。理由は説明しやすいが、想定外に弱い。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#5C4F8C">
+<link rel="canonical" href="https://marumisupport-bit.github.io/giri/genai/b01.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../index.html">ギリ合格シリーズ｜資格の問題集</a></header>
+<main>
+<nav class="crumb"><a href="../index.html">トップ</a> › <a href="index.html">生成AIパスポート</a> › AIの基礎</nav>
+<h1>ルールベースと機械学習｜生成AIパスポートの要点と練習問題</h1>
+<p class="lead">生成AIパスポート試験「AIの基礎」の頻出テーマです。要点を読んだら、下の練習問題で確認しましょう。</p>
+<h2>要点</h2>
+<div class="card"><ul class="points"><li>ルールベース＝人が書いた「もし〜なら」の規則で判断。理由は説明しやすいが、想定外に弱い。</li><li>機械学習＝データから規則性を学ぶ。学習を終えたものが「学習済みモデル」。</li><li>AI ⊃ 機械学習 ⊃ ディープラーニング（多層のニューラルネットワーク）。</li></ul></div>
+<div class="card trap"><span class="label">ひっかけに注意</span>ルールを「人が書く」のがルールベース。「データから学ぶ」のが機械学習。</div>
+<h2>練習問題（4問）</h2>
+<div class="card">
+<p><b>問1.</b> AIに知能をもたせる2つの代表的な仕組みの組み合わせとして、適切なものはどれか。</p>
+<ol class="choices"><li>ルールベースと機械学習</li><li>ハードウェアとOS</li><li>検索エンジンと表計算</li><li>クラウドとオンプレミス</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：1. ルールベースと機械学習</p>
+<p>AIに知能をもたらす仕組みは、人が決めたルールで動かす「ルールベース」と、データから規則性を学ぶ「機械学習」の2つに大きく分けられる。</p>
+</details>
+</div><div class="card">
+<p><b>問2.</b> 「もし〇〇なら△△する」という、人があらかじめ決めた規則に従って判断するAIの仕組みはどれか。</p>
+<ol class="choices"><li>教師なし学習</li><li>ルールベース</li><li>ディープラーニング</li><li>強化学習</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：2. ルールベース</p>
+<p>ルールベースは、人が作った条件と動作の規則（if-then）に従って判断する。規則に書かれていない状況には対応できない。</p>
+</details>
+</div><div class="card">
+<p><b>問3.</b> ルールベースのAIの限界として、適切なものはどれか。</p>
+<ol class="choices"><li>同じ入力でも毎回違う結果を返す</li><li>大量の学習データがないと動かない</li><li>想定していない状況や例外への対応が難しく、ルールの追加・保守に手間がかかる</li><li>判断の理由を人が説明できない</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：3. 想定していない状況や例外への対応が難しく、ルールの追加・保守に手間がかかる</p>
+<p>ルールベースは判断の理由が明確な反面、現実の多様な状況をすべて規則に書くことが難しく、規則が増えるほど保守も大変になる。この限界から、データで学ぶ機械学習へと発展した。</p>
+</details>
+</div><div class="card">
+<p><b>問4.</b> 機械学習の説明として、適切なものはどれか。</p>
+<ol class="choices"><li>人がすべての判断ルールを書き込んでおく技術</li><li>人間の脳を物理的に再現した装置</li><li>インターネット上の情報を検索して表示する技術</li><li>データからパターンや規則性をコンピュータ自身が学習し、予測や判断に使う技術</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：4. データからパターンや規則性をコンピュータ自身が学習し、予測や判断に使う技術</p>
+<p>機械学習は、データからパターンを学び、未知のデータに対して予測・判断を行う技術。ルールを人が書くのではなく、データから学ぶ点がルールベースと異なる。</p>
+</details>
+</div>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.marumi.genai&amp;referrer=utm_source%3Dweb%26utm_medium%3Db01%26utm_campaign%3Dgenai" rel="noopener">アプリで全462問を解く（無料）<small>Google Play「生成AIパスポート 問題集・模擬試験｜ギリ合格」</small></a>
+<div class="pager"><span></span><a href="b02.html">教師あり・教師なし・強化学習 →</a></div>
+</main>
+<footer>
+<p>掲載している問題と解説は、公開されている試験範囲・法令・公的資料をもとに独自に作成したものです。実際の試験問題ではありません。試験の主催団体・政府機関とは関係ありません。最新の試験情報は必ず公式サイトでご確認ください。</p>
+<p>このサイトは Cookie やアクセス解析を使っていません。<a href="https://sites.google.com/view/marumi-shikaku-privacy" rel="noopener">アプリのプライバシーポリシー</a></p>
+<p>© marumi</p>
+</footer>
+</body>
+</html>

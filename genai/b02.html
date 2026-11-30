@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>教師あり・教師なし・強化学習｜生成AIパスポートの要点と練習問題</title>
+<meta name="description" content="生成AIパスポート試験の「教師あり・教師なし・強化学習」を要点・覚え方・ひっかけと練習問題4問で解説。教師あり学習＝入力と正解の組（教師データ）で学ぶ。">
+<meta property="og:title" content="教師あり・教師なし・強化学習｜生成AIパスポートの要点と練習問題">
+<meta property="og:description" content="生成AIパスポート試験の「教師あり・教師なし・強化学習」を要点・覚え方・ひっかけと練習問題4問で解説。教師あり学習＝入力と正解の組（教師データ）で学ぶ。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#5C4F8C">
+<link rel="canonical" href="https://marumisupport-bit.github.io/giri/genai/b02.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../index.html">ギリ合格シリーズ｜資格の問題集</a></header>
+<main>
+<nav class="crumb"><a href="../index.html">トップ</a> › <a href="index.html">生成AIパスポート</a> › AIの基礎</nav>
+<h1>教師あり・教師なし・強化学習｜生成AIパスポートの要点と練習問題</h1>
+<p class="lead">生成AIパスポート試験「AIの基礎」の頻出テーマです。要点を読んだら、下の練習問題で確認しましょう。</p>
+<h2>要点</h2>
+<div class="card"><ul class="points"><li>教師あり学習＝入力と正解の組（教師データ）で学ぶ。</li><li>教師なし学習＝正解なしで、データの構造やまとまりを見つける。</li><li>強化学習＝試行錯誤で「報酬」が最大になる行動（方策）を学ぶ。半教師あり＝少量の正解＋大量の正解なし。</li></ul></div>
+<div class="card memo"><span class="label">覚え方</span>ゲームで勝つと得点→強化学習、顧客のグループ分け→教師なし。</div>
+<h2>練習問題（4問）</h2>
+<div class="card">
+<p><b>問1.</b> 入力データと正解（ラベル）の組を与えて学習させる機械学習の手法はどれか。</p>
+<ol class="choices"><li>教師あり学習</li><li>ルールベース</li><li>教師なし学習</li><li>強化学習</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：1. 教師あり学習</p>
+<p>教師あり学習は、入力と正解の組（教師データ）から、入力に対する正しい出力を学ぶ。分類や回帰に使われる。</p>
+</details>
+</div><div class="card">
+<p><b>問2.</b> 正解データを与えず、データそのものの構造や特徴から、似たもの同士のまとまりを見つける手法はどれか。</p>
+<ol class="choices"><li>強化学習</li><li>教師なし学習</li><li>転移学習</li><li>教師あり学習</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：2. 教師なし学習</p>
+<p>教師なし学習は、正解のないデータから構造やパターンを見つける。代表例はクラスタリングや次元削減。</p>
+</details>
+</div><div class="card">
+<p><b>問3.</b> 試行錯誤を通じて、行動の結果として得られる「報酬」が最大になる行動のしかたを学ぶ手法はどれか。</p>
+<ol class="choices"><li>半教師あり学習</li><li>教師なし学習</li><li>強化学習</li><li>教師あり学習</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：3. 強化学習</p>
+<p>強化学習は、エージェントが環境の中で行動し、得られる報酬を最大にするよう学習する。囲碁AIやロボットの制御などで使われる。</p>
+</details>
+</div><div class="card">
+<p><b>問4.</b> 少量の正解付きデータと、大量の正解なしデータを組み合わせて学習する手法はどれか。</p>
+<ol class="choices"><li>ルールベース</li><li>強化学習</li><li>教師なし学習</li><li>半教師あり学習</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：4. 半教師あり学習</p>
+<p>半教師あり学習は、正解付けの手間を減らすため、少量のラベル付きデータと大量のラベルなしデータを組み合わせて学習する。</p>
+</details>
+</div>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.marumi.genai&amp;referrer=utm_source%3Dweb%26utm_medium%3Db02%26utm_campaign%3Dgenai" rel="noopener">アプリで全462問を解く（無料）<small>Google Play「生成AIパスポート 問題集・模擬試験｜ギリ合格」</small></a>
+<div class="pager"><a href="b01.html">← ルールベースと機械学習</a><a href="b03.html">分類・回帰・クラスタリング →</a></div>
+</main>
+<footer>
+<p>掲載している問題と解説は、公開されている試験範囲・法令・公的資料をもとに独自に作成したものです。実際の試験問題ではありません。試験の主催団体・政府機関とは関係ありません。最新の試験情報は必ず公式サイトでご確認ください。</p>
+<p>このサイトは Cookie やアクセス解析を使っていません。<a href="https://sites.google.com/view/marumi-shikaku-privacy" rel="noopener">アプリのプライバシーポリシー</a></p>
+<p>© marumi</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Temperature・Top-p・コンテキストウィンドウ｜生成AIパスポートの要点と練習問題</title>
+<meta name="description" content="生成AIパスポート試験の「Temperature・Top-p・コンテキストウィンドウ」を要点・覚え方・ひっかけと練習問題4問で解説。Temperature低い＝安定・一貫性、高い＝多様・創造的（ぶれも大きい）。">
+<meta property="og:title" content="Temperature・Top-p・コンテキストウィンドウ｜生成AIパスポートの要点と練習問題">
+<meta property="og:description" content="生成AIパスポート試験の「Temperature・Top-p・コンテキストウィンドウ」を要点・覚え方・ひっかけと練習問題4問で解説。Temperature低い＝安定・一貫性、高い＝多様・創造的（ぶれも大きい）。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#5C4F8C">
+<link rel="canonical" href="https://marumisupport-bit.github.io/giri/genai/g06.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../index.html">ギリ合格シリーズ｜資格の問題集</a></header>
+<main>
+<nav class="crumb"><a href="../index.html">トップ</a> › <a href="index.html">生成AIパスポート</a> › 生成AI</nav>
+<h1>Temperature・Top-p・コンテキストウィンドウ｜生成AIパスポートの要点と練習問題</h1>
+<p class="lead">生成AIパスポート試験「生成AI」の頻出テーマです。要点を読んだら、下の練習問題で確認しましょう。</p>
+<h2>要点</h2>
+<div class="card"><ul class="points"><li>Temperature低い＝安定・一貫性、高い＝多様・創造的（ぶれも大きい）。</li><li>Top-p＝確率の高い順に合計pまでの候補から選ぶ。</li><li>コンテキストウィンドウ＝一度に扱えるトークン量の上限。超えると古い部分が考慮されない。</li></ul></div>
+<div class="card memo"><span class="label">覚え方</span>正確さ重視→Temperature低め、アイデア出し→高め。</div>
+<h2>練習問題（4問）</h2>
+<div class="card">
+<p><b>問1.</b> 生成パラメータの「Temperature（温度）」を低く設定したときの出力の傾向として、適切なものはどれか。</p>
+<ol class="choices"><li>確率の高いトークンが選ばれやすくなり、安定した一貫性のある出力になりやすい</li><li>出力される文章が必ず長くなる</li><li>確率の低いトークンも選ばれやすくなり、多様で意外性のある出力になりやすい</li><li>ハルシネーションが必ず起きなくなる</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：1. 確率の高いトークンが選ばれやすくなり、安定した一貫性のある出力になりやすい</p>
+<p>Temperatureを低くすると確率の高いトークンが選ばれやすくなり、出力が安定する。高くすると多様で創造的な出力になりやすいが、ぶれも大きくなる。</p>
+</details>
+</div><div class="card">
+<p><b>問2.</b> キャッチコピーのアイデアを幅広く出してもらいたいときの生成パラメータの設定として、適切なものはどれか。</p>
+<ol class="choices"><li>Temperatureを0にする</li><li>Temperatureを高めにする</li><li>コンテキストウィンドウを0にする</li><li>トークン数の上限を1にする</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：2. Temperatureを高めにする</p>
+<p>Temperatureを高めにすると、確率の低い言葉も選ばれやすくなり、多様なアイデアが出やすくなる。正確さが求められる用途では低めにする。</p>
+</details>
+</div><div class="card">
+<p><b>問3.</b> 生成パラメータの「Top-p」の説明として、適切なものはどれか。</p>
+<ol class="choices"><li>p回だけ回答を生成し、最も長いものを選ぶ</li><li>回答の上位p件のWebサイトを検索する</li><li>確率の高いトークンから順に、確率の合計がpに達するまでの候補の中から次のトークンを選ぶ</li><li>p文字ごとに改行を入れる</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：3. 確率の高いトークンから順に、確率の合計がpに達するまでの候補の中から次のトークンを選ぶ</p>
+<p>Top-pは、確率の高い順にトークンを並べ、累積確率がpに達するまでの候補だけから選ぶ設定。pを小さくすると候補が絞られ、出力が安定する。</p>
+</details>
+</div><div class="card">
+<p><b>問4.</b> 長い会話を続けていると、最初のほうで伝えた条件をLLMが守らなくなることがある。主な原因として考えられるものはどれか。</p>
+<ol class="choices"><li>Temperatureが0になった</li><li>モデルのパラメータが減った</li><li>事前学習がやり直された</li><li>会話の量がコンテキストウィンドウの上限を超え、最初の部分が考慮されなくなった</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：4. 会話の量がコンテキストウィンドウの上限を超え、最初の部分が考慮されなくなった</p>
+<p>コンテキストウィンドウを超えると、古い部分の内容がモデルに渡されなくなる。重要な条件は改めて伝えるか、要点をまとめ直すとよい。</p>
+</details>
+</div>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.marumi.genai&amp;referrer=utm_source%3Dweb%26utm_medium%3Dg06%26utm_campaign%3Dgenai" rel="noopener">アプリで全462問を解く（無料）<small>Google Play「生成AIパスポート 問題集・模擬試験｜ギリ合格」</small></a>
+<div class="pager"><a href="g05.html">← ハルシネーション</a><a href="g07.html">LLMとオンプレミス・オープンLLM →</a></div>
+</main>
+<footer>
+<p>掲載している問題と解説は、公開されている試験範囲・法令・公的資料をもとに独自に作成したものです。実際の試験問題ではありません。試験の主催団体・政府機関とは関係ありません。最新の試験情報は必ず公式サイトでご確認ください。</p>
+<p>このサイトは Cookie やアクセス解析を使っていません。<a href="https://sites.google.com/view/marumi-shikaku-privacy" rel="noopener">アプリのプライバシーポリシー</a></p>
+<p>© marumi</p>
+</footer>
+</body>
+</html>

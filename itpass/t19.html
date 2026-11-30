@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>認証とアクセス管理｜ITパスポートの要点と練習問題</title>
+<meta name="description" content="ITパスポート試験の「認証とアクセス管理」を要点・覚え方・ひっかけと練習問題4問で解説。多要素認証＝知識・所有物・生体のうち2つ以上を組み合わせる。">
+<meta property="og:title" content="認証とアクセス管理｜ITパスポートの要点と練習問題">
+<meta property="og:description" content="ITパスポート試験の「認証とアクセス管理」を要点・覚え方・ひっかけと練習問題4問で解説。多要素認証＝知識・所有物・生体のうち2つ以上を組み合わせる。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#4B5A8F">
+<link rel="canonical" href="https://marumisupport-bit.github.io/giri/itpass/t19.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../index.html">ギリ合格シリーズ｜資格の問題集</a></header>
+<main>
+<nav class="crumb"><a href="../index.html">トップ</a> › <a href="index.html">ITパスポート</a> › テクノロジ</nav>
+<h1>認証とアクセス管理｜ITパスポートの要点と練習問題</h1>
+<p class="lead">ITパスポート試験「テクノロジ」の頻出テーマです。要点を読んだら、下の練習問題で確認しましょう。</p>
+<h2>要点</h2>
+<div class="card"><ul class="points"><li>多要素認証＝知識・所有物・生体のうち2つ以上を組み合わせる。</li><li>シングルサインオン＝1回の認証で複数サービス。最小権限の原則＝必要最小限の権限だけ。</li><li>パスワードは長く、文字の種類を多くし、使い回さない。</li></ul></div>
+<h2>練習問題（4問）</h2>
+<div class="card">
+<p><b>問1.</b> 利用者の認証で、「知識」「所有物」「生体情報」のうち異なる2つ以上の要素を組み合わせて認証することを何というか。</p>
+<ol class="choices"><li>シングルサインオン</li><li>リスクベース認証</li><li>多要素認証</li><li>ワンタイムパスワード</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：3. 多要素認証</p>
+<p>多要素認証は、たとえば「パスワード（知識）」と「スマートフォンに届く確認コード（所有物）」を組み合わせる。</p>
+</details>
+</div><div class="card">
+<p><b>問2.</b> 数字（0〜9）の10種類の文字を使って、4文字のパスワードを作る。作れるパスワードは何通りか。（同じ文字を何度使ってもよい。）</p>
+<ol class="choices"><li>40</li><li>10,000</li><li>100,000</li><li>1,048,576</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：2. 10,000</p>
+<p>1文字ごとに10通りなので、10^4 ＝ 10,000通り。文字の種類や長さを増やすと、総当たり攻撃に強くなる。</p>
+</details>
+</div><div class="card">
+<p><b>問3.</b> 一度の認証で、利用を許可された複数のシステムやサービスに、再度ログインせずにアクセスできる仕組みはどれか。</p>
+<ol class="choices"><li>シングルサインオン</li><li>CAPTCHA</li><li>ワンタイムパスワード</li><li>多要素認証</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：1. シングルサインオン</p>
+<p>シングルサインオン（SSO）は利便性が高い一方、認証情報が漏れると多くのサービスに影響するので、強固な認証と組み合わせるのが望ましい。</p>
+</details>
+</div><div class="card">
+<p><b>問4.</b> 英小文字（a〜z）の26種類の文字を使って、4文字のパスワードを作る。作れるパスワードは何通りか。（同じ文字を何度使ってもよい。）</p>
+<ol class="choices"><li>104</li><li>456,976</li><li>4,569,760</li><li>11,881,376</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：2. 456,976</p>
+<p>1文字ごとに26通りなので、26^4 ＝ 456,976通り。文字の種類や長さを増やすと、総当たり攻撃に強くなる。</p>
+</details>
+</div>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.marumi.itpass&amp;referrer=utm_source%3Dweb%26utm_medium%3Dt19%26utm_campaign%3Ditpass" rel="noopener">アプリで全614問を解く（無料）<small>Google Play「ITパスポート 問題集・一問一答｜ギリ合格」</small></a>
+<div class="pager"><a href="t18.html">← 情報セキュリティ管理とリスク</a><a href="t20.html">ネットワークの防御 →</a></div>
+</main>
+<footer>
+<p>掲載している問題と解説は、公開されている試験範囲・法令・公的資料をもとに独自に作成したものです。実際の試験問題ではありません。試験の主催団体・政府機関とは関係ありません。最新の試験情報は必ず公式サイトでご確認ください。</p>
+<p>ITパスポートは独立行政法人情報処理推進機構（IPA）の登録商標です。</p>
+<p>このサイトは Cookie やアクセス解析を使っていません。<a href="https://sites.google.com/view/marumi-shikaku-privacy" rel="noopener">アプリのプライバシーポリシー</a></p>
+<p>© marumi</p>
+</footer>
+</body>
+</html>

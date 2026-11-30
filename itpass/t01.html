@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>2進数と基数変換｜ITパスポートの要点と練習問題</title>
+<meta name="description" content="ITパスポート試験の「2進数と基数変換」を要点・覚え方・ひっかけと練習問題4問で解説。2進数→10進数：1の桁の重み（128・64・32・16・8・4・2・1）を足す。">
+<meta property="og:title" content="2進数と基数変換｜ITパスポートの要点と練習問題">
+<meta property="og:description" content="ITパスポート試験の「2進数と基数変換」を要点・覚え方・ひっかけと練習問題4問で解説。2進数→10進数：1の桁の重み（128・64・32・16・8・4・2・1）を足す。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#4B5A8F">
+<link rel="canonical" href="https://marumisupport-bit.github.io/giri/itpass/t01.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><a href="../index.html">ギリ合格シリーズ｜資格の問題集</a></header>
+<main>
+<nav class="crumb"><a href="../index.html">トップ</a> › <a href="index.html">ITパスポート</a> › テクノロジ</nav>
+<h1>2進数と基数変換｜ITパスポートの要点と練習問題</h1>
+<p class="lead">ITパスポート試験「テクノロジ」の頻出テーマです。要点を読んだら、下の練習問題で確認しましょう。</p>
+<h2>要点</h2>
+<div class="card"><ul class="points"><li>2進数→10進数：1の桁の重み（128・64・32・16・8・4・2・1）を足す。</li><li>16進数は1桁が16倍ずつ。A＝10、B＝11、…、F＝15。</li><li>nビットで表せるのは2^n通り（8ビットで256通り）。</li></ul></div>
+<h2>練習問題（4問）</h2>
+<div class="card">
+<p><b>問1.</b> 2進数 01000110 を10進数で表したものはどれか。</p>
+<ol class="choices"><li>54</li><li>68</li><li>70</li><li>71</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：3. 70</p>
+<p>1の桁の重みを足す。2^6 ＋ 2^2 ＋ 2^1 ＝ 70。</p>
+</details>
+</div><div class="card">
+<p><b>問2.</b> 10進数 170 を8ビットの2進数で表したものはどれか。</p>
+<ol class="choices"><li>01010101</li><li>01010100</li><li>10101011</li><li>10101010</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：4. 10101010</p>
+<p>170 を2で割り続け、余りを下の桁から並べる。または 170 を2のべき乗の和に分ける：128 ＋ 32 ＋ 8 ＋ 2 ＝ 170。よって 10101010。</p>
+</details>
+</div><div class="card">
+<p><b>問3.</b> 2進数 00011000 と 00101110 を足した結果を、8ビットの2進数で表したものはどれか。</p>
+<ol class="choices"><li>01000110</li><li>01000111</li><li>01000100</li><li>00111110</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：1. 01000110</p>
+<p>10進数にすると 24 ＋ 46 ＝ 70。これを2進数にすると 01000110。2進数のまま足す場合は、1＋1＝10 で上の桁に繰り上げる。</p>
+</details>
+</div><div class="card">
+<p><b>問4.</b> 16進数 CB を10進数で表したものはどれか。</p>
+<ol class="choices"><li>188</li><li>193</li><li>203</li><li>213</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ans">正解：3. 203</p>
+<p>16進数は1桁が16倍ずつ。C（＝12）×16 ＋ B（＝11）＝ 203。</p>
+</details>
+</div>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.marumi.itpass&amp;referrer=utm_source%3Dweb%26utm_medium%3Dt01%26utm_campaign%3Ditpass" rel="noopener">アプリで全614問を解く（無料）<small>Google Play「ITパスポート 問題集・一問一答｜ギリ合格」</small></a>
+<div class="pager"><a href="m09.html">← 内部統制とITガバナンス</a><a href="t02.html">論理演算と集合 →</a></div>
+</main>
+<footer>
+<p>掲載している問題と解説は、公開されている試験範囲・法令・公的資料をもとに独自に作成したものです。実際の試験問題ではありません。試験の主催団体・政府機関とは関係ありません。最新の試験情報は必ず公式サイトでご確認ください。</p>
+<p>ITパスポートは独立行政法人情報処理推進機構（IPA）の登録商標です。</p>
+<p>このサイトは Cookie やアクセス解析を使っていません。<a href="https://sites.google.com/view/marumi-shikaku-privacy" rel="noopener">アプリのプライバシーポリシー</a></p>
+<p>© marumi</p>
+</footer>
+</body>
+</html>
